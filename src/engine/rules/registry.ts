@@ -1,0 +1,12 @@
+import heading from './headingOrder'
+import link from './linkPurpose'
+import alt from './altQuality'
+import landmark from './landmarkStructure'
+import tab from './positiveTabindex'
+import duplicate from './duplicateId'
+import page from './pageLanguageTitle'
+import labels from './formLabels'
+import target from './targetSize'
+import focus from './focusVisibility'
+export const registry = [heading, link, alt, landmark, tab, duplicate, page, labels, target, focus]
+export const registryVersion = '1.0.0'

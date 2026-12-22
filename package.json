@@ -1,0 +1,40 @@
+{
+  "name": "accessibility-audit-tool",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src scripts tests e2e",
+    "test": "vitest run tests",
+    "build": "npm run typecheck && vite build && node scripts/notices.mjs",
+    "preview": "vite preview",
+    "e2e": "playwright test",
+    "measure": "node --import tsx scripts/measure.ts",
+    "readability": "node --import tsx src/explain/readability.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "axe-core": "^4.14.1",
+    "lucide-react": "^0.545.0",
+    "parse5": "^7.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.77.0",
+    "vite": "^7.3.8",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^3.2.7"
+  }
+}

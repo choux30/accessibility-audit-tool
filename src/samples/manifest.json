@@ -1,0 +1,14 @@
+[
+{"page":"broken-1","notes":"Library search, weak contrast, outline and focus.","seeded":[["button-name","#go","certain"],["color-contrast","#kicker","certain"],["form-labels","#catalog","certain"],["heading-order","#events","likely"],["link-purpose","#story","likely"],["positive-tabindex","#visit","likely"],["focus-visibility-hint","#go","needs-review"]]},
+{"page":"broken-2","notes":"Detached label, duplicate zip ID, required cue, invalid state and metadata.","seeded":[["aria-valid-attr-value","#join","certain"],["duplicate-id","html > body > main > p:nth-of-type(2)","certain"],["form-labels","#email","certain"],["page-language-title","html","certain"],["form-labels","html > body > main > input:nth-of-type(2)","needs-review"],["page-language-title","html","likely"]]},
+{"page":"broken-3","notes":"File name, missing description, repeated caption and small button.","seeded":[["alt-quality","#lake","certain"],["alt-quality","#trail","certain"],["alt-quality","#tree","needs-review"],["target-size","#next","likely"]]},
+{"page":"broken-4","notes":"Two unnamed menus and ambiguous links. Heading outside a landmark, no main.","seeded":[["landmark-structure","html > body","likely"],["landmark-structure","#city","needs-review"],["landmark-structure","#tasks","needs-review"],["landmark-structure","#topic","needs-review"],["link-purpose","#one","needs-review"],["link-purpose","#two","needs-review"]]},
+{"page":"broken-5","notes":"No title, two main headings, ARIA errors, empty link with zero size.","seeded":[["aria-roles","#fake","certain"],["aria-valid-attr","#enroll","certain"],["link-purpose","#blank","certain"],["page-language-title","html","certain"],["target-size","#blank","likely"],["heading-order","#second","needs-review"]]},
+{"page":"broken-6","notes":"Bare URL, suspect alt prefix, invalid language code and missing state.","seeded":[["aria-required-attr","#alert","certain"],["html-lang-valid","html","certain"],["link-purpose","#url","likely"],["alt-quality","#train","needs-review"]]},
+{"page":"fixed-1","notes":"Library repairs. A static preview still needs manual testing.","seeded":[]},
+{"page":"fixed-2","notes":"Unique IDs, linked labels and explicit required text.","seeded":[]},
+{"page":"fixed-3","notes":"Empty decorative alt alongside caption, larger target.","seeded":[]},
+{"page":"near-miss-1","notes":"Decorative image and generic visible link with a fuller accessible name.","seeded":[]},
+{"page":"near-miss-2","notes":"Visually hidden label, skip link, negative tabindex and replacement focus ring.","seeded":[]},
+{"page":"near-miss-3","notes":"Large text with adequate contrast, named menus and inline link.","seeded":[]}
+]
